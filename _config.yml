@@ -20,3 +20,6 @@ include:
 
 logo: "/assets/images/logo.jpg"
 masthead_title: "Marcos Tattoo"
+
+url: "https://teles-max.github.io"
+baseurl: "/marcos-tatoo"
