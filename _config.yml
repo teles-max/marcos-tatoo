@@ -1,0 +1,22 @@
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: dark
+locale: pt-BR
+title: Marcos Tattoo
+description: Estúdio de tatuagem e piercing em Cocalzinho de Goiás
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
+footer:
+  links:
+    - label: "Instagram"
+      icon: "fab fa-fw fa-instagram"
+      url: "https://instagram.com/marcostatoo1"
+    - label: "WhatsApp"
+      icon: "fab fa-fw fa-whatsapp"
+      url: "https://wa.me/5562985246286"
+
+include:
+  - _pages
+
+logo: "/assets/images/logo.jpg"
+masthead_title: "Marcos Tattoo"

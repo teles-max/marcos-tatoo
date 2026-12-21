@@ -1,0 +1,7 @@
+main:
+  - title: "Início"
+    url: /
+  - title: "Portfólio"
+    url: /portfolio/
+  - title: "Contato"
+    url: /#sobre-o-marcos-tatoo
