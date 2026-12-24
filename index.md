@@ -3,7 +3,7 @@ layout: splash
 title: "MARCOS TATTOO"
 excerpt: "Estúdio de Tattoo • Arte na pele. Identidade em cada traço."
 header:
-  overlay_image: /assets/images/layot.jpg
+  overlay_image: /assets/images/portfolio/layot.jpg
   overlay_filter: 0.4
   actions:
     - label: "Ver portfólio"

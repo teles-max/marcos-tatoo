@@ -3,3 +3,6 @@ _site/
 .sass-cache/
 vendor/
 .bundle/
+
+# Artefatos do sistema macOS
+.DS_Store
