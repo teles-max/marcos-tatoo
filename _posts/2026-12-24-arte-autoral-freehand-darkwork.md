@@ -1,18 +1,22 @@
 ---
-title: "Freehand: Darkwork, Tribal e Cybersigilismo adaptados à anatomia"
+title: "Freehand autoral: Darkwork, Tribal e Cybersigilismo adaptados à anatomia"
 date: 2026-12-24
-layout: single
-categories: [tattoo, técnicas]
+categories: [tattoo, tecnicas]
 tags: [freehand, darkwork, tribal, cybersigilismo, blackout, anatomia]
 classes: wide
 header:
   overlay_image: /assets/images/portfolio/tattoo01_mao_cybersigilism_blackout.jpeg
   overlay_filter: 0.5
+  teaser: /assets/images/portfolio/tattoo01_mao_cybersigilism_blackout.jpeg
+  og_image: /assets/images/portfolio/tattoo01_mao_cybersigilism_blackout.jpeg
+  og_image_alt: "Cybersigilismo blackout freehand em preto, desenhado direto na pele"
 ---
 
 ## Por que freehand?
 
-Tatuagem **freehand** é a arte desenhada **direto na pele, sem decalque**. O tatuador não projeta um traço pronto em papel e colar: ele **desenha e tampa ao mesmo tempo**, lendo o corpo em tempo real. Em estilos de alto contraste como **Darkwork**, **Tribal** e **Cybersigilismo**, essa leitura faz toda a diferença — porque são linguagens de **preto sólido, linhas grossas e curvas marcantes**, que dependem da forma da pele para viverem bem.
+Tatuagem **freehand** é a arte desenhada **direto na pele, sem decalque**. O tatuador não projeta um traço pronto em papel e cola: ele **desenha e tampa ao mesmo tempo**, lendo o corpo em tempo real. Em estilos de alto contraste como **Darkwork**, **Tribal** e **Cybersigilismo**, essa leitura faz toda a diferença — porque são linguagens de **preto sólido, linhas grossas e curvas marcantes**, que dependem da forma da pele para viverem bem.
+
+Um trabalho freehand bem-feito é, antes de tudo, um trabalho de **leitura**. O desenho nasce ali, na hora, com a anatomia do cliente e não de uma moldura pronta.
 
 ## Darkwork: o peso do preto
 
@@ -20,7 +24,7 @@ O **darkwork** trabalha a **negritude e o contraste**. Superfícies pretas, degr
 
 ## Tribal: simetria e cultura
 
-O **tribal** carrega padrões fortes, simétricos e inspirados em **culturas ancestrais** — maori, polinésia, geometria tribal. É uma linguagem de **movimento**: linhas que se enrolam, terminam em pontas e criam senso de direção. Adaptação à anatomia aqui é sobre **fluxo** — a peça tem que "correr" junto com o músculo e a curva do corpo, nunca cortar o corpo em pedaços desconexos. Freehand permite ajustar essa curvatura ao centímetro, encaixando o desenho no formato real da região.
+O **tribal** carrega padrões fortes, simétricos e inspirados em **culturas ancestrais** — maori, polinésia, geometria tribal. É uma linguagem de **movimento**: linhas que se enrolam, terminam em pontas e criam senso de direção. A adaptação à anatomia aqui é sobre **fluxo** — a peça tem que "correr" junto com o músculo e a curva do corpo, nunca cortar o corpo em pedaços desconexos. O freehand permite ajustar essa curvatura ao centímetro, encaixando o desenho no formato real da região.
 
 ## Cybersigilismo: geometria e estética cyber
 
