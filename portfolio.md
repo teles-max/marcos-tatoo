@@ -102,3 +102,9 @@ classes: wide
 
 ## Dark e fine line
 {% include galeria.html filtro="tattoo-dark" filtro2="tattoo-fine-line" alt="Tatuagem dark e fine line" %}
+
+## Piercings
+
+<a href="{{ "/assets/images/portfolio/Colagem de Piercings Marcos Tattoo.png" | relative_url }}" target="_blank" rel="noopener">
+  <img class="colagem-piercings" src="{{ "/assets/images/portfolio/Colagem de Piercings Marcos Tattoo.png" | relative_url }}" alt="Colagem de Piercings Marcos Tattoo" loading="lazy">
+</a>
