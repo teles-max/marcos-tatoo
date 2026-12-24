@@ -3,5 +3,7 @@ main:
     url: /
   - title: "Portfólio"
     url: /portfolio/
+  - title: "Blog"
+    url: /blog/
   - title: "Contato"
     url: /#sobre-o-marcos-tatoo
